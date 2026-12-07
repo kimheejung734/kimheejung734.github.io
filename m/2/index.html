@@ -8,111 +8,118 @@
   *{box-sizing:border-box;margin:0;padding:0}
   body{overflow-x:hidden;font-family:-apple-system,"Apple SD Gothic Neo","Pretendard",sans-serif;background:#fff;color:#1b1b1b;
        font-size:16px;line-height:1.75;-webkit-text-size-adjust:100%}
-  .bar{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid #eceff1;
-       position:sticky;top:0;background:#fff;z-index:9}
-  .bar .logo{font-weight:800;color:#03c75a;font-size:18px;letter-spacing:-.5px}
-  .bar .cafe{font-size:14px;color:#333;font-weight:700}
+  .bar{display:flex;align-items:center;gap:10px;padding:16px 16px;background:#1a56db;
+       position:sticky;top:0;z-index:9}
+  .bar .logo{font-weight:700;color:#fff;font-size:21px;letter-spacing:-.3px;font-style:italic}
+  .bar .cafe{font-size:19px;color:#fff;font-weight:800;margin-left:2px}
   .bar .sp{flex:1}
-  .bar .x{color:#9aa3ab;font-size:18px}
-  main{padding:16px 16px 40px;max-width:100%;margin:0 auto}
-  .boardrow{display:flex;align-items:center;margin-bottom:8px}
-  .board{font-size:12.5px;color:#03a94f;font-weight:700}
+  .bar svg{width:23px;height:23px;display:block}
+  main{padding:14px 16px 40px;max-width:100%;margin:0 auto}
+  .boardrow{display:flex;align-items:center;padding:10px 0;margin-bottom:6px}
+  .board{font-size:13px;color:#4a4f57;font-weight:500}
   .boardrow .sp{flex:1}
-  .enter-top{font-size:12.5px;font-weight:700;color:#03c75a;border:1px solid #03c75a;border-radius:16px;padding:5px 13px;text-decoration:none}
-  h1{word-break:keep-all;overflow-wrap:anywhere;font-size:19px;line-height:1.45;letter-spacing:-.02em;margin:0 0 12px;font-weight:800}
-  .writer{display:flex;align-items:center;gap:9px;padding-bottom:14px;border-bottom:1px solid #eceff1;margin-bottom:16px}
-  .ava{width:34px;height:34px;border-radius:50%;background:#eef1f4;display:grid;place-items:center;font-size:15px}
-  .writer .n{font-size:13.5px;font-weight:700}
-  .writer .badge{display:inline-block;margin-left:5px;font-size:11px;font-weight:700;color:#2b7fe0;background:#eaf2ff;border-radius:4px;padding:1px 6px}
-  .writer .d{font-size:12px;color:#9aa3ab}
-  .writer .sub{margin-left:auto;font-size:12.5px;font-weight:700;color:#444;border:1px solid #d7dce1;border-radius:14px;padding:5px 12px;background:#fff}
-  .body p{margin:0 0 12px;word-break:keep-all;overflow-wrap:anywhere}
-  .body p.e{height:10px;margin:0}
-  .body b{font-weight:700}
-  .body .quote{border-left:3px solid #2b7fe0;padding-left:12px;margin:0 0 16px;font-weight:700}
-  .body img{max-width:100%;height:auto;display:block;margin:8px 0;border-radius:6px}
-  .body a{color:#03a94f;word-break:break-all}
-  .cta-link{margin:20px 0 10px;font-size:15px}
-  .cta-link a{color:#2b6cd4;font-weight:700;text-decoration:none}
-  .cta-btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#2ea3f2;color:#fff;
-           font-size:16.5px;font-weight:800;border-radius:28px;padding:16px 10px;text-decoration:none;margin:0 0 18px}
-  .og{display:flex;gap:10px;border:1px solid #e6e9ec;border-radius:10px;padding:10px;margin:16px 0}
-  .og img{width:88px;height:88px;object-fit:cover;border-radius:8px;flex:0 0 88px}
-  .og .t{font-size:13.5px;font-weight:700;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-  .og .d{font-size:12px;color:#9aa3ab;margin-top:6px}
-  .acts{display:flex;align-items:center;gap:14px;border:1px solid #eceff1;border-radius:24px;padding:12px 18px;margin:18px 0;font-size:14.5px;font-weight:700;color:#333}
-  .acts span{display:inline-flex;align-items:center;gap:6px}
+  .enter-top{font-size:13px;font-weight:700;color:#1a66e0;border:1px solid #bcd2fb;border-radius:18px;padding:7px 16px;text-decoration:none;background:#fff}
+  h1{word-break:keep-all;overflow-wrap:anywhere;font-size:21px;line-height:1.4;letter-spacing:-.02em;margin:18px 0 16px;font-weight:800;display:flex;align-items:center;gap:8px}
+  h1 .cal{font-size:26px}
+  .writer{display:flex;align-items:center;gap:10px;padding-bottom:16px;border-bottom:1px solid #eceff1;margin-bottom:22px}
+  .ava{width:38px;height:38px;border-radius:50%;background:#eef1f4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23c3cad1'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z'/%3E%3C/svg%3E") center/22px no-repeat}
+  .writer .n{font-size:15.5px;font-weight:800;display:flex;align-items:center}
+  .writer .badge{display:inline-block;margin-left:6px;font-size:12px;font-weight:700;color:#2b7fe0;background:#eaf2ff;border-radius:4px;padding:2px 7px}
+  .writer .d{font-size:12.5px;color:#9aa3ab;margin-top:3px}
+  .writer .sub{margin-left:auto;font-size:13px;font-weight:700;color:#333;border:1px solid #d7dce1;border-radius:16px;padding:7px 16px;background:#fff}
+  .body p{margin:0 0 14px;word-break:keep-all;overflow-wrap:anywhere;font-size:16px}
+  .body b{font-weight:800}
+  .body .quote{border-left:3px solid #1a66e0;padding-left:13px;margin:4px 0 22px;font-weight:800;font-size:18px}
+  .body hr{border:none;border-top:1px solid #eceff1;margin:18px 0}
+  .cta-box{border-left:3px solid #1a66e0;padding-left:16px;margin:26px 0 20px}
+  .cta-box .warn{font-size:17px;font-weight:700;margin-bottom:16px}
+  .cta-box .warn .ic{margin-right:4px}
+  .cta-box .warn a{color:#1a66e0;text-decoration:none}
+  .cta-btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#2ba7e0;color:#fff;
+           font-size:17px;font-weight:800;border-radius:30px;padding:18px 10px;text-decoration:none}
+  .acts{display:flex;align-items:center;gap:14px;border:1px solid #eceff1;border-radius:26px;padding:13px 20px;margin:22px 0;font-size:15px;font-weight:600;color:#333}
   .acts .div{width:1px;height:14px;background:#e6e9ec}
   .acts .sp{flex:1}
-  .cmt{margin-top:10px;border-top:1px solid #eceff1;padding-top:14px}
-  .cmt .h{display:flex;align-items:center;font-size:15px;font-weight:800;color:#222;margin-bottom:10px}
+  .cmt{margin-top:14px;border-top:1px solid #eceff1;padding-top:16px}
+  .cmt .h{display:flex;align-items:center;font-size:16px;font-weight:800;color:#222;margin-bottom:14px}
   .cmt .h .sp{flex:1}
-  .cmt .it{display:flex;gap:10px;padding:11px 0;border-bottom:1px solid #f1f3f5}
-  .cmt .av{width:32px;height:32px;border-radius:50%;background:#eef1f4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23b9c3cc'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z'/%3E%3C/svg%3E") center/19px no-repeat;flex:0 0 32px}
-  .cmt .nk{font-size:13px;font-weight:700;color:#2b2b2b}
-  .cmt .tx{font-size:14px;line-height:1.6;margin-top:2px}
-  .cmt .dt{font-size:12px;color:#9aa3ab;margin-top:6px}
-  .cmt .dt b{font-weight:600;color:#7b8794;margin-right:10px}
-  .cmt .more{display:flex;justify-content:space-between;padding:14px 2px;font-size:13px;color:#7b8794}
-  .cmt .inputbox{margin-top:8px;border:1px solid #e6e9ec;border-radius:22px;padding:13px 16px;color:#b9c3cc;font-size:14px}
-  .foot{color:#9aa3ab;font-size:12px;margin-top:22px;text-align:center}
+  .cmt .h .eye{font-size:17px;margin-left:8px}
+  .cmt .it{display:flex;gap:11px;padding:13px 0;border-bottom:1px solid #f1f3f5;position:relative}
+  .cmt .av{width:34px;height:34px;border-radius:50%;flex:0 0 34px;background:#eef1f4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23c3cad1'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z'/%3E%3C/svg%3E") center/20px no-repeat}
+  .cmt .col{flex:1;min-width:0;padding-right:28px}
+  .cmt .row1{display:flex;align-items:center}
+  .cmt .nk{font-size:14px;font-weight:700;color:#2b2b2b}
+  .cmt .row1 .sp{flex:1}
+  .cmt .dots{color:#c3cad1;font-size:16px;letter-spacing:1px}
+  .cmt .tx{font-size:14.5px;line-height:1.6;margin-top:4px;word-break:keep-all}
+  .cmt .dt{font-size:12.5px;color:#9aa3ab;margin-top:7px}
+  .cmt .heart{position:absolute;right:0;top:14px;color:#c3cad1;font-size:16px}
+  .cmt .more{display:flex;justify-content:space-between;padding:16px 2px;font-size:13.5px;color:#7b8794}
+  .cmt .inputbox{margin-top:10px;border:1px solid #e6e9ec;border-radius:22px;padding:14px 18px;color:#b9c3cc;font-size:14px}
+  .foot{color:#9aa3ab;font-size:12px;margin-top:24px;text-align:center}
 </style>
 </head>
 <body>
-<div class="bar"><span class="logo">Café</span><span class="cafe">공지사항</span><span class="sp"></span><span class="x">⌕</span><span class="x">☰</span></div>
+<div class="bar"><span class="logo">Café</span><span class="cafe">공지사항</span><span class="sp"></span>
+  <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="20" y1="20" x2="15.5" y2="15.5"/></svg>
+  <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+</div>
 <main>
   <div class="boardrow"><span class="board">• 자유게시판 ›</span><span class="sp"></span><a class="enter-top" href="https://t.me/+7uZDRUBq4fhkZmM1">입장하기</a></div>
-  <h1>📅 카페 주요 공지사항 안내문</h1>
-  <div class="writer"><div class="ava">☕</div><div><div class="n">운영자<span class="badge">운영자</span></div><div class="d">카페운영진 2026.12.06. 21:06 · 조회 176</div></div><div class="sub">구독</div></div>
+  <h1><span class="cal">📅</span>카페 주요 공지사항 안내문</h1>
+  <div class="writer"><div class="ava"></div><div><div class="n">운영자<span class="badge">운영자</span></div><div class="d">카페운영진 2026.12.06. 21:06 · 조회 176</div></div><div class="sub">구독</div></div>
   <div class="body">
     <p class="quote">안녕하세요. 카페 운영진입니다.</p>
     <p>오랜 논의와 회의를 거쳐 12월부로<br>카페 공부방을 개설하게 되었습니다.</p>
     <p><b>이번 공부방에서는 운영진이 직접<br>주식시장에서 최소 1년 이상 스스로 살아남을 수 있는<br>매매 기법과 노하우를 공유해 드릴 예정입니다.</b></p>
+    <hr>
     <p>잘못된 종목 선정으로 계좌를 잃는 방식에서 벗어나,<br>스스로 리스크를 관리할 수 있는 포트 운영 방법과<br>주식 관리 시스템을 중심으로 교육을 진행하고자 합니다.</p>
     <p>기존의 카페 공부방은 카카오톡 플랫폼을 통해<br>소정의 유료 강의 형태로 운영되어 왔습니다.</p>
+    <hr>
     <p><b>하지만 이번 12월부터는<br>더 많은 회원님들께 실질적인 도움을 드리고자,</b></p>
     <p><b>유료 운영을 전면 중단하고<br>무료 전환과 함께 텔레그램 플랫폼으로 이전하였습니다.</b></p>
     <p>이번 결정을 통해 기존에 제공되던 콘텐츠와 서비스를<br>신규 회원분들도 아무런 부담 없이<br>학습에 활용하실 수 있으리라 생각합니다.</p>
     <p><b>공부방 입장을 원하시는 분들은<br>아래 안내를 통해 편하게 참여해 주시기 바랍니다.</b></p>
   </div>
-  <div class="cta-link">⚠️ <a href="https://t.me/+7uZDRUBq4fhkZmM1">카페 공부방 바로 입장하기</a></div>
-  <a class="cta-btn" href="https://t.me/+7uZDRUBq4fhkZmM1">✈ 카페 공부방 바로 입장하기 ›</a>
-  <a class="og" href="https://t.me/+7uZDRUBq4fhkZmM1" target="_blank"><img src="/img/2.png"><div><div class="t">🏛 프라임 투자 아카데미 · 공식 커뮤니티</div><div class="d">m.site.naver.com</div></div></a>
+  <div class="cta-box">
+    <div class="warn"><span class="ic">⚠️</span><a href="https://t.me/+7uZDRUBq4fhkZmM1">카페 공부방 바로 입장하기</a></div>
+    <a class="cta-btn" href="https://t.me/+7uZDRUBq4fhkZmM1">✈ 카페 공부방 바로 입장하기 ›</a>
+  </div>
   <div class="acts"><span>♡ 좋아요 370</span><div class="div"></div><span>댓글 171 ○</span><span class="sp"></span><span>↗</span></div>
   <div class="cmt">
-    <div class="h"><span>댓글 171 ›</span><span class="sp"></span><span>👁 ⬡</span></div>
-    <div class="it"><div class="av"></div><div><div class="nk">공부하장</div><div class="tx">입장 완료했습니다 🙋‍♂️ 잘 부탁드립니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:32</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">엘쑤</div><div class="tx">저도 방금 들어왔어요 이번에는 그냥 눈팅만 하지 않고 제대로 공부해보려고 합니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:33</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">6현돌이들</div><div class="tx">드디어 들어왔네요. 평소 주식 공부를 해야겠다고 생각만 하고 계속 미뤘는데 이번 기회에 조금씩이라도 꾸준히 해보겠습니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:35</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">코쿠니요</div><div class="tx">안내해주신 링크 통해서 들어왔습니다 감사합니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:37</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">2드라이븐2</div><div class="tx">주식 시작한 지 얼마 안 돼서 아직 모르는 게 많습니다. 종목을 보는 기준부터 하나씩 배워보고 싶어요</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:40</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">주식천재배지호</div><div class="tx">입장했습니다~ 요즘 매매할 때마다 기준이 흔들려서 고민이 많았는데 이번에 제대로 공부해봐야겠네요</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:42</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">주식네이놈</div><div class="tx">저도 참여했습니다 좋은 내용 많이 배우겠습니다 🙌</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:44</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">소백산청솔모</div><div class="tx">그동안 유튜브나 블로그 찾아보면서 혼자 공부했는데 정보가 너무 많다 보니 오히려 헷갈릴 때가 많더라고요. 이번에는 하나씩 정리하면서 배워보고 싶습니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:46</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">mimir2200</div><div class="tx">방금 들어왔습니다 이번 12월에는 주식 공부를 좀 제대로 해보려고요</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:48</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">바야바</div><div class="tx">공부방 잘 들어왔습니다. 운영진분들도 준비하시느라 고생 많으셨을 것 같네요</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:50</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">신이와사비</div><div class="tx">저도 입장했어요</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:52</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">30대맞을래</div><div class="tx">혼자 매매하다 보면 잘하고 있는 건지 확신이 없을 때가 많은데 같이 공부할 수 있어서 좋습니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:54</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">반집승9928</div><div class="tx">입장 완료요! 이번에는 종목 하나하나 따라가기보다는 제가 직접 판단할 수 있는 기준을 만들어보고 싶네요</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:56</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">3대도심 용산</div><div class="tx">방금 참여했습니다. 주식은 오래 했는데 아직도 매매할 때 감으로 판단하는 부분이 많아서 이번 기회에 다시 공부해보려고 합니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 21:58</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">지그미다</div><div class="tx">저도 들어왔습니다 잘 부탁드려요</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:00</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">엘렌트</div><div class="tx">요즘 시장 보면서 공부의 필요성을 많이 느끼고 있었는데 마침 좋은 기회가 생겼네요. 꾸준히 따라가보겠습니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:02</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">상어가죽</div><div class="tx">입장했습니다 🙇‍♀️ 좋은 기회 만들어주셔서 감사합니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:04</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">워배맨시</div><div class="tx">저는 그동안 수익이 조금 나면 욕심내고 손실이 나면 급하게 대응하는 식이었는데 이런 부분부터 하나씩 고쳐보고 싶습니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:06</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">희희희 트레이더</div><div class="tx">방금 들어왔어요. 생각보다 쉽게 입장되네요 ㅎㅎ</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:08</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">군자독거청년</div><div class="tx">공부방 참여했습니다. 혼자 책이나 영상으로 공부할 때는 이해한 것 같다가도 실제 매매에서는 잘 안 되더라고요. 이번에는 실제로 적용하는 방법까지 배워보고 싶습니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:10</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">미녀8822</div><div class="tx">저도 입장 완료했습니다 이번에는 중간에 포기하지 않고 꾸준히 해볼게요</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:12</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">천지캐피탈</div><div class="tx">좋은 공간 만들어주셔서 감사드립니다. 주식은 결국 오래 살아남는 게 중요하다고 생각해서 이번 공부방에서 기본부터 제대로 익혀보고 싶습니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:14</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">나는 주식스캘퍼</div><div class="tx">입장했습니다~ 평소 궁금했던 내용들이 많았는데 차근차근 배워보겠습니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:16</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">ODYODY</div><div class="tx">저도 방금 들어왔습니다. 요즘 매매가 잘 안 풀려서 이것저것 바꾸기보다는 일단 제 기준부터 다시 잡아봐야겠다는 생각이 들었어요</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:18</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">solnera</div><div class="tx">공부방 들어왔어요! 아직 초보라서 많이 부족하지만 하나씩 알아가겠습니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:20</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">과일이열리는나무</div><div class="tx">입장 완료했습니다 12월부터 같이 공부하게 돼서 좋네요</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:22</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">트레이더 김TT</div><div class="tx">그동안 주변에서 좋다고 하는 종목 위주로 따라간 적이 많았는데 이제는 제가 판단할 수 있어야겠다는 생각이 들었습니다. 이번 기회에 제대로 배워볼게요</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:24</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">디플125</div><div class="tx">저도 참여했습니다. 시장 흐름을 보는 방법부터 차근차근 익혀보고 싶습니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:26</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">비노</div><div class="tx">방금 들어왔어요 🙌 열심히 따라가겠습니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:28</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">생존손절</div><div class="tx">주식 공부를 어디서부터 해야 할지 막막했는데 이런 식으로 같이 배울 수 있는 공간이 생겨서 다행이네요. 저도 꾸준히 참여해보겠습니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:30</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">황금류</div><div class="tx">입장했습니다! 이번에는 수익 자체에만 신경 쓰기보다는 매매 원칙을 만드는 걸 목표로 해보려고 합니다</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:32</div></div></div>
-    <div class="it"><div class="av"></div><div><div class="nk">꿈꾸는달력2</div><div class="tx">저도 들어왔습니다.</div><div class="dt"><b>좋아요</b> <b>답글쓰기</b> 2026.12.06. 22:34</div></div></div>
+    <div class="h"><span>댓글 171 ›</span><span class="sp"></span><span class="eye">👁</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">공부하장</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">입장 완료했습니다 🙋‍♂️ 잘 부탁드립니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">엘쑤</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">저도 방금 들어왔어요 이번에는 그냥 눈팅만 하지 않고 제대로 공부해보려고 합니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">6현돌이들</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">드디어 들어왔네요. 평소 주식 공부를 해야겠다고 생각만 하고 계속 미뤘는데 이번 기회에 조금씩이라도 꾸준히 해보겠습니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">코쿠니요</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">안내해주신 링크 통해서 들어왔습니다 감사합니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">2드라이븐2</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">주식 시작한 지 얼마 안 돼서 아직 모르는 게 많습니다. 종목을 보는 기준부터 하나씩 배워보고 싶어요</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">주식천재배지호</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">입장했습니다~ 요즘 매매할 때마다 기준이 흔들려서 고민이 많았는데 이번에 제대로 공부해봐야겠네요</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">주식네이놈</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">저도 참여했습니다 좋은 내용 많이 배우겠습니다 🙌</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">소백산청솔모</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">그동안 유튜브나 블로그 찾아보면서 혼자 공부했는데 정보가 너무 많다 보니 오히려 헷갈릴 때가 많더라고요. 이번에는 하나씩 정리하면서 배워보고 싶습니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">mimir2200</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">방금 들어왔습니다 이번 12월에는 주식 공부를 좀 제대로 해보려고요</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">바야바</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">공부방 잘 들어왔습니다. 운영진분들도 준비하시느라 고생 많으셨을 것 같네요</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">신이와사비</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">저도 입장했어요</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">30대맞을래</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">혼자 매매하다 보면 잘하고 있는 건지 확신이 없을 때가 많은데 같이 공부할 수 있어서 좋습니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">반집승9928</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">입장 완료요! 이번에는 종목 하나하나 따라가기보다는 제가 직접 판단할 수 있는 기준을 만들어보고 싶네요</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">3대도심 용산</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">방금 참여했습니다. 주식은 오래 했는데 아직도 매매할 때 감으로 판단하는 부분이 많아서 이번 기회에 다시 공부해보려고 합니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">지그미다</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">저도 들어왔습니다 잘 부탁드려요</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">엘렌트</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">요즘 시장 보면서 공부의 필요성을 많이 느끼고 있었는데 마침 좋은 기회가 생겼네요. 꾸준히 따라가보겠습니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">상어가죽</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">입장했습니다 🙇‍♀️ 좋은 기회 만들어주셔서 감사합니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">워배맨시</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">저는 그동안 수익이 조금 나면 욕심내고 손실이 나면 급하게 대응하는 식이었는데 이런 부분부터 하나씩 고쳐보고 싶습니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">희희희 트레이더</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">방금 들어왔어요. 생각보다 쉽게 입장되네요 ㅎㅎ</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">군자독거청년</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">공부방 참여했습니다. 혼자 책이나 영상으로 공부할 때는 이해한 것 같다가도 실제 매매에서는 잘 안 되더라고요. 이번에는 실제로 적용하는 방법까지 배워보고 싶습니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">미녀8822</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">저도 입장 완료했습니다 이번에는 중간에 포기하지 않고 꾸준히 해볼게요</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">천지캐피탈</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">좋은 공간 만들어주셔서 감사드립니다. 주식은 결국 오래 살아남는 게 중요하다고 생각해서 이번 공부방에서 기본부터 제대로 익혀보고 싶습니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">나는 주식스캘퍼</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">입장했습니다~ 평소 궁금했던 내용들이 많았는데 차근차근 배워보겠습니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">ODYODY</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">저도 방금 들어왔습니다. 요즘 매매가 잘 안 풀려서 이것저것 바꾸기보다는 일단 제 기준부터 다시 잡아봐야겠다는 생각이 들었어요</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">solnera</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">공부방 들어왔어요! 아직 초보라서 많이 부족하지만 하나씩 알아가겠습니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">과일이열리는나무</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">입장 완료했습니다 12월부터 같이 공부하게 돼서 좋네요</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">트레이더 김TT</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">그동안 주변에서 좋다고 하는 종목 위주로 따라간 적이 많았는데 이제는 제가 판단할 수 있어야겠다는 생각이 들었습니다. 이번 기회에 제대로 배워볼게요</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">디플125</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">저도 참여했습니다. 시장 흐름을 보는 방법부터 차근차근 익혀보고 싶습니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">비노</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">방금 들어왔어요 🙌 열심히 따라가겠습니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">생존손절</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">주식 공부를 어디서부터 해야 할지 막막했는데 이런 식으로 같이 배울 수 있는 공간이 생겨서 다행이네요. 저도 꾸준히 참여해보겠습니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">황금류</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">입장했습니다! 이번에는 수익 자체에만 신경 쓰기보다는 매매 원칙을 만드는 걸 목표로 해보려고 합니다</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
+    <div class="it"><div class="av"></div><div class="col"><div class="row1"><span class="nk">꿈꾸는달력2</span><span class="sp"></span><span class="dots">⋮</span></div><div class="tx">저도 들어왔습니다.</div><div class="dt">답글쓰기</div></div><span class="heart">♡</span></div>
     <div class="more"><span>다음 댓글 더보기 ›</span><span>마지막 댓글로 ↓</span></div>
     <div class="inputbox">댓글을 남겨보세요</div>
   </div>
