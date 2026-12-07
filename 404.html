@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>cafenaver.kr</title>
+</head>
+<body>
+<script>
+(function(){
+  var m = location.pathname.match(/^\/(\d+)\/?$/);
+  if (m) {
+    var n = parseInt(m[1], 10);
+    if (n >= 1 && n <= 10000) {
+      location.replace('https://www.cafenaver.kr/');
+    }
+  }
+})();
+</script>
+</body>
+</html>
