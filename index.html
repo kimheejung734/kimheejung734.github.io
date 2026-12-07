@@ -14,7 +14,7 @@
   .bar .cafe{font-size:19px;color:#fff;font-weight:800;margin-left:2px}
   .bar .sp{flex:1}
   .bar svg{width:23px;height:23px;display:block}
-  main{padding:14px 16px 40px;max-width:100%;margin:0 auto}
+  main{padding:14px 16px 100px;max-width:100%;margin:0 auto}
   .boardrow{display:flex;align-items:center;padding:10px 0;margin-bottom:6px}
   .board{font-size:13px;color:#4a4f57;font-weight:500}
   .boardrow .sp{flex:1}
@@ -37,6 +37,8 @@
   .cta-box .warn a{color:#1a66e0;text-decoration:none}
   .cta-btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#2ba7e0;color:#fff;
            font-size:17px;font-weight:800;border-radius:30px;padding:18px 10px;text-decoration:none}
+  .fixed-cta{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid #eceff1;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+  .fixed-cta .cta-btn{margin:0}
   .acts{display:flex;align-items:center;gap:14px;border:1px solid #eceff1;border-radius:26px;padding:13px 20px;margin:22px 0;font-size:15px;font-weight:600;color:#333}
   .acts .div{width:1px;height:14px;background:#e6e9ec}
   .acts .sp{flex:1}
@@ -66,7 +68,7 @@
 <main>
   <div class="boardrow"><span class="board">• 자유게시판 ›</span><span class="sp"></span><a class="enter-top" href="https://t.me/+7uZDRUBq4fhkZmM1">입장하기</a></div>
   <h1><span class="cal">📅</span>카페 주요 공지사항 안내문</h1>
-  <div class="writer"><div class="ava"></div><div><div class="n">운영자<span class="badge">운영자</span></div><div class="d">카페운영진 2026.12.06. 21:06 · 조회 176</div></div><div class="sub">구독</div></div>
+  <div class="writer"><div class="ava"></div><div><div class="n">운영자<span class="badge">운영자</span></div><div class="d">카페운영진 2026.12.06. 21:06 · 조회 3,742</div></div><div class="sub">구독</div></div>
   <div class="body">
     <p class="quote">안녕하세요. 카페 운영진입니다.</p>
     <p>오랜 논의와 회의를 거쳐 12월부로<br>카페 공부방을 개설하게 되었습니다.</p>
@@ -124,5 +126,5 @@
   </div>
   <div class="foot">카페에서 진행되는 공지입니다.</div>
 </main>
-<!--/$-->
+<div class="fixed-cta"><a class="cta-btn" href="https://t.me/+7uZDRUBq4fhkZmM1">✈ 카페 공부방 바로 입장하기 ›</a></div><!--/$-->
 </div><iframe id="pcv" src="/pc/" title="PC"></iframe></body></html>
