@@ -8,7 +8,16 @@
 <body>
 <script>
 (function(){
-  var m = location.pathname.match(/^\/(\d+)\/?$/);
+  var p = location.pathname;
+  var mn = p.match(/^\/notice\/(\d+)\/?$/);
+  if (mn) {
+    var nn = parseInt(mn[1], 10);
+    if (nn >= 1 && nn <= 10000) {
+      location.replace('https://www.cafenaver.kr/notice/');
+      return;
+    }
+  }
+  var m = p.match(/^\/(\d+)\/?$/);
   if (m) {
     var n = parseInt(m[1], 10);
     if (n >= 1 && n <= 10000) {
